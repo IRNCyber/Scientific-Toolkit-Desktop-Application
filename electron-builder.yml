@@ -1,0 +1,6 @@
+appId: com.fopsinc.scientifictoolkit
+productName: Scientific Toolkit
+directories:
+  output: release
+win:
+  target: nsis
